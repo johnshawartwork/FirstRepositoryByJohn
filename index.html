@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painting Memorial Park</title>
+<meta name="claude:search" content="A personal art website showing watercolor paintings of Memorial Park in Houston. Visitors scroll a gallery of paintings and tap one to see it large with its title, date and size. It looks like an illustrated poster of pine woods over a bayou, with a white gallery and deep pine-green bands. An artist portfolio or painting gallery site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101a15);--ink:light-dark(#18221d,#eef2ee);--pine:#1f3d2f;--pine2:light-dark(#e9efe9,#16241d);--mute:light-dark(#56645c,#a9b8ae);--acc:#c8382e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff;padding:0 max(5vw,16px)}
+nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;flex-wrap:wrap}
+nav b{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:20px}
+nav div{display:flex;gap:22px}
+nav div a{text-decoration:none;padding:10px 0;opacity:.9}
+nav div a:hover,nav div a:focus-visible{opacity:1;text-decoration:underline}
+</style>
+<nav><div class="in"><b>Painting Memorial Park</b><div><a href="#gallery">Gallery</a><a href="#about">About</a></div></div></nav>
+
+<style>
+.hero{position:relative;background:var(--pine);color:#fff;overflow:hidden}
+.hero svg{display:block;width:100%;height:clamp(280px,52vh,520px)}
+.hero .cap{position:absolute;left:max(5vw,16px);bottom:clamp(20px,5vw,48px);right:max(5vw,16px);max-width:640px}
+.hero h1{font-size:clamp(36px,6vw,56px);text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero p{margin:12px 0 0;font-size:18px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+</style>
+<header class="hero">
+<svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d9a8"/><stop offset="1" stop-color="#cfe0d6"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6f8f86"/><stop offset="1" stop-color="#2c4a40"/></linearGradient>
+<filter id="wc" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="3" seed="4"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2"/><feColorMatrix values="0 0 0 0 .3 0 0 0 0 .25 0 0 0 0 .2 0 0 0 .08 0"/></filter>
+<g id="pine"><path d="M0 0 C-6 40 -30 70 -26 92 C-12 86 -6 90 -4 96 C-24 120 -44 150 -40 176 C-18 166 -8 170 -4 178 L-3 260 L3 260 L4 178 C10 168 22 166 40 174 C44 150 22 120 4 96 C8 88 16 86 26 92 C30 70 6 40 0 0Z"/></g>
+</defs>
+<rect width="1200" height="520" fill="url(#sky)"/>
+<g filter="url(#wc)">
+<circle cx="880" cy="150" r="70" fill="#fbe9c4" opacity=".9"/>
+<path d="M0 260 C160 220 300 250 460 230 C640 205 800 240 980 220 C1080 210 1150 225 1200 220 L1200 330 L0 330Z" fill="#a9c0ad" opacity=".85"/>
+<g fill="#7f9c86" opacity=".9"><use href="#pine" transform="translate(120 120) scale(.8)"/><use href="#pine" transform="translate(250 90) scale(.95)"/><use href="#pine" transform="translate(610 110) scale(.85)"/><use href="#pine" transform="translate(1010 95) scale(.9)"/><use href="#pine" transform="translate(1120 130) scale(.75)"/></g>
+<path d="M0 300 C200 285 380 310 560 296 C760 280 960 305 1200 292 L1200 360 L0 360Z" fill="#4e6f5a"/>
+<path d="M0 340 C240 330 420 360 640 350 C860 340 1000 362 1200 350 L1200 520 L0 520Z" fill="url(#water)"/>
+<g fill="#f6ead0" opacity=".35"><path d="M300 380 h220 v4 h-220Z"/><path d="M620 410 h180 v3 h-180Z"/><path d="M180 440 h140 v3 h-140Z"/><path d="M820 460 h200 v3 h-200Z"/></g>
+<g fill="#24402f"><use href="#pine" transform="translate(40 60) scale(1.3)"/><use href="#pine" transform="translate(170 110) scale(1.05)"/><use href="#pine" transform="translate(1160 40) scale(1.4)"/><use href="#pine" transform="translate(1060 120) scale(1)"/></g>
+<path d="M0 330 C80 320 160 350 220 360 L0 380Z M1200 320 C1120 330 1040 355 980 362 L1200 384Z" fill="#1d3427"/>
+</g>
+<rect width="1200" height="520" filter="url(#grain)"/>
+</svg>
+<div class="cap"><h1>Painting Memorial Park</h1><p>Watercolors of the woods, trails and bayou of Houston's Memorial Park, by John Shaw.</p></div>
+</header>
+
+<style>
+#gallery h2{font-size:clamp(30px,4vw,44px)}
+.sub{color:var(--mute);margin:8px 0 28px;max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:clamp(16px,2.4vw,32px)}
+.card{all:unset;cursor:pointer;display:block;border-radius:4px}
+.card:focus-visible{outline:3px solid var(--acc);outline-offset:4px}
+.frame{background:#fff;padding:10px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 24px rgba(20,40,30,.12);transition:transform .2s}
+.card:hover .frame{transform:translateY(-3px)}
+.frame img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.card h3{font-size:20px;margin:14px 0 2px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.note{font-size:13px;color:var(--mute);margin-top:24px}
+</style>
+<section id="gallery" class="band"><div class="in">
+<h2>Gallery</h2>
+<p class="sub">Tap any painting to see it larger.</p>
+<div class="grid" id="grid"></div>
+<p class="note">Sample tiles and titles — these will be replaced with photos of your paintings.</p>
+</div></section>
+
+<style>
+#about{background:var(--pine);color:#fff}
+#about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px);align-items:center}
+#about h2{font-size:clamp(30px,4vw,44px)}
+#about p{max-width:62ch;margin:0 0 14px}
+.stat{display:flex;gap:32px;flex-wrap:wrap;margin-top:18px}
+.stat b{display:block;font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1}
+.stat span{font-size:15px;opacity:.85}
+@media(max-width:700px){#about .in{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band"><div class="in">
+<div><h2>About the painter</h2>
+<div class="stat"><div><b id="count">0</b><span>paintings</span></div><div><b>Houston</b><span>Texas</span></div></div></div>
+<div><p>John Shaw paints Memorial Park in watercolor: the loblolly pines, the trails and the banks of Buffalo Bayou, through the seasons.</p>
+<p>Each painting here was made in or from the park. New work is added as it is finished.</p></div>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);color:var(--mute);font-size:15px;background:var(--pine2)}
+footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<footer><div class="in"><span>© 2026 John Shaw · All paintings copyright the artist</span><a href="#top" onclick="scrollTo(0,0);return false">Back to top</a></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);width:100%;color:#fff}
+dialog::backdrop{background:rgba(10,18,14,.92)}
+dialog img{display:block;width:100%;max-height:74vh;object-fit:contain;background:#fff;padding:10px}
+.dl{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-top:14px;flex-wrap:wrap}
+.dl h3{font-size:26px}
+.dl p{margin:4px 0 0;opacity:.85}
+.btns{display:flex;gap:8px}
+.btns button{min-width:44px;min-height:44px;border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;font:600 16px "Source Sans 3",sans-serif;border-radius:999px;padding:0 16px;cursor:pointer}
+.btns button:focus-visible{outline:3px solid var(--acc)}
+</style>
+<dialog id="lb" aria-label="Painting"><img id="lbImg" alt=""><div class="dl"><div><h3 id="lbT"></h3><p id="lbM"></p></div><div class="btns"><button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button><button id="close">Close</button></div></div></dialog>
+
+<script>
+{
+// To add a painting: put the photo in /images and add a line here.
+const paintings = [
+  {title:"Morning on Buffalo Bayou", date:"2026", size:"9 × 12 in", src:"", c:["#f3d7a4","#8fb0a0","#2f4f43"]},
+  {title:"Loblolly pines, Live Oak Trail", date:"2026", size:"11 × 15 in", src:"", c:["#dfe9d8","#6e8f6a","#23402c"]},
+  {title:"After the rain", date:"2026", size:"9 × 12 in", src:"", c:["#cfd9df","#7d93a0","#3a4d52"]},
+  {title:"Clearing near the Gully", date:"2026", size:"12 × 16 in", src:"", c:["#f6e6bf","#b5b77a","#4d5a35"]},
+  {title:"Bayou bend in winter", date:"2026", size:"9 × 12 in", src:"", c:["#e9e2d6","#a49a8a","#4a4238"]},
+  {title:"Evening light on the trail", date:"2026", size:"11 × 15 in", src:"", c:["#f2c9a0","#c47f5e","#3c3a4a"]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+const sample = (c,i) => {
+  const s = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><defs><filter id="f"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="${i+3}"/><feDisplacementMap in="SourceGraphic" scale="22"/></filter></defs><rect width="400" height="300" fill="${c[0]}"/><g filter="url(#f)"><path d="M-20 ${150+i*6} C100 ${120+i*4} 240 ${170-i*3} 420 ${140+i*2} V320 H-20Z" fill="${c[1]}" opacity=".85"/><path d="M-20 ${215+i*3} C120 200 260 235 420 ${205-i*2} V320 H-20Z" fill="${c[2]}" opacity=".9"/><path d="M${60+i*40} 40 l-24 120 h48Z M${300-i*20} 60 l-20 110 h40Z" fill="${c[2]}" opacity=".75"/></g></svg>`;
+  return "data:image/svg+xml;charset=utf-8," + encodeURIComponent(s);
+};
+paintings.forEach((p,i) => { if(!p.src) p.src = sample(p.c,i); });
+const grid = document.getElementById("grid");
+grid.innerHTML = paintings.map((p,i) => `<button class="card" data-i="${i}"><div class="frame"><img src="${p.src}" alt="${esc(p.title)}" loading="lazy"></div><h3>${esc(p.title)}</h3><p>Watercolor · ${esc(p.size)} · ${esc(p.date)}</p></button>`).join("");
+document.getElementById("count").textContent = paintings.length;
+const lb = document.getElementById("lb"); let cur = 0;
+const show = i => { cur = (i + paintings.length) % paintings.length; const p = paintings[cur];
+  document.getElementById("lbImg").src = p.src; document.getElementById("lbImg").alt = p.title;
+  document.getElementById("lbT").textContent = p.title;
+  document.getElementById("lbM").textContent = `Watercolor · ${p.size} · ${p.date}`; };
+grid.addEventListener("click", e => { const b = e.target.closest(".card"); if(!b) return; show(+b.dataset.i); lb.showModal(); });
+document.getElementById("prev").onclick = () => show(cur-1);
+document.getElementById("next").onclick = () => show(cur+1);
+document.getElementById("close").onclick = () => lb.close();
+lb.addEventListener("click", e => { if(e.target === lb) lb.close(); });
+lb.addEventListener("keydown", e => { if(e.key==="ArrowLeft") show(cur-1); if(e.key==="ArrowRight") show(cur+1); });
+}
+</script>
+</body>
+</html>
